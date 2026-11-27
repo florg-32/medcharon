@@ -1,0 +1,15 @@
+.toolbar button {
+    height: 2.5rem;
+    padding-block: 0;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.stat {
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}

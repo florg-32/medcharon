@@ -1,0 +1,15 @@
+[package]
+name = "worte"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dioxus = { version = "0.8.0-alpha.4", features = ["web"] }
+dioxus-timers = "0.8.0-alpha.4"
+fastrand = { version = "2.5.0", features = ["js"] }
+itertools = "0.15.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
