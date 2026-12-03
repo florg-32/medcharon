@@ -3,6 +3,7 @@ use std::time::Duration;
 use dioxus::prelude::*;
 use dioxus_timers::use_interval;
 
+mod word_list;
 mod words;
 
 const TOTAL_TIME: Duration = Duration::from_mins(20);
@@ -15,7 +16,7 @@ fn main() {
 
 #[component]
 fn App() -> Element {
-    let set = use_hook(|| words::GameSet::new(&words::load_words()));
+    let set = use_hook(|| words::GameSet::new());
     let selections = use_hook(|| {
         (0..set.0.len())
             .map(|_| Signal::new(None::<char>))

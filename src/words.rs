@@ -1,29 +1,14 @@
-use std::ops::RangeInclusive;
-
 use itertools::Itertools;
 
-const WORDS: &str = include_str!("../words.txt");
-const WORD_LENGTHS: RangeInclusive<usize> = 7..=10;
-
-/// Loads the word list, grouped by length: index `i` holds words of length `WORD_LENGTHS.start() + i`.
-pub fn load_words() -> Vec<Vec<&'static str>> {
-    let mut words = vec![Vec::new(); WORD_LENGTHS.count()];
-    for word in WORDS.lines().map(str::trim) {
-        let len = word.chars().count();
-        if WORD_LENGTHS.contains(&len) {
-            words[len - WORD_LENGTHS.start()].push(word);
-        }
-    }
-    words
-}
+use crate::word_list;
 
 #[derive(Debug, Clone)]
 pub struct GameSet(pub Vec<Word>);
 
 impl GameSet {
-    pub fn new(words: &[Vec<&'static str>]) -> Self {
+    pub fn new() -> Self {
         let mut set: Vec<&'static str> = Vec::new();
-        for list in words {
+        for list in word_list::WORDS {
             set.extend(fastrand::choose_multiple(list.iter().copied(), 4));
         }
         fastrand::shuffle(&mut set);

@@ -1,14 +1,10 @@
-Aachen
 Aal
-Aarau
-Aargau
 Abbau
 Abberufung
 Abbild
 Abbildung
 Abbruch
 Abc
-Abchasien
 Abdeckung
 Abend
 Abendakademie
@@ -175,7 +171,6 @@ Adagio
 Adaptierung
 Adaption
 Ade
-Aden
 Ader
 Aderlass
 Adieu
@@ -195,8 +190,6 @@ Aerobic
 Affekt
 Affront
 Afghane
-Afghanistan
-Afrika
 Afrikaner
 After
 Agenda
@@ -265,24 +258,18 @@ Akupunktur
 Akustik
 Akzent
 Akzeptanz
-Alabama
 Alarm
 Alarmanlage
 Alarmbereitschaft
 Alarmglocke
 Alarmstufe
-Alaska
 Albaner
-Albanien
 Albtraum
 Album
 Ale
-Alexandria
 Alfa
 Alge
-Algerien
 Algerier
-Algier
 Algorithmus
 Alibi
 Alien
@@ -354,11 +341,9 @@ Ambivalenz
 Ambulanz
 Ameise
 Amen
-Amerika
 Amerikaner
 Amerikanerin
 Amin
-Amman
 Ammann
 Ammoniak
 Amnestie
@@ -399,7 +384,6 @@ Analytiker
 Ananas
 Anarchie
 Anarchist
-Anatolien
 Anatomie
 Anbau
 Anbaugebiet
@@ -408,11 +392,9 @@ Anbieter
 Anbindung
 Anblick
 Andacht
-Andalusien
 Andante
 Andenken
 Andeutung
-Andorra
 Andrang
 Androhung
 Aneignung
@@ -442,7 +424,6 @@ Angesicht
 Angestellte
 Angleichung
 Angler
-Angola
 Angreifer
 Angriff
 Angriffskrieg
@@ -452,7 +433,6 @@ Anhaltspunkt
 Anhang
 Anhebung
 Animation
-Ankara
 Ankauf
 Anklage
 Anklagebank
@@ -534,7 +514,6 @@ Anstiftung
 Anstrengung
 Anstrich
 Ansturm
-Antarktis
 Anteil
 Anteilnahme
 Anteilseigner
@@ -556,7 +535,6 @@ Antrieb
 Antritt
 Antrittsbesuch
 Antrittsrede
-Antwerpen
 Antwort
 Anwachs
 Anwalt
@@ -594,7 +572,6 @@ Apparatur
 Appartement
 Appeal
 Appell
-Appenzell
 Appetit
 Applaus
 Applikation
@@ -603,7 +580,6 @@ Aquarell
 Aquarium
 Ara
 Araber
-Arabien
 Arabisch
 Arbeit
 Arbeiter
@@ -699,10 +675,7 @@ Argumentation
 Argwohn
 Ari
 Arie
-Arizona
 Arkade
-Arkansas
-Arktis
 Arm
 Armada
 Armatur
@@ -712,7 +685,6 @@ Armbanduhr
 Armee
 Armeechef
 Armenhaus
-Armenien
 Armenier
 Armenviertel
 Armut
@@ -746,14 +718,11 @@ Asche
 Aschenbecher
 Aschenputtel
 Aschermittwoch
-Aserbaidschan
-Asien
 Askese
 Aspekt
 Asphalt
 Aspirant
 Assekuranz
-Assisi
 Assistent
 Assistentin
 Assoziation
@@ -779,7 +748,6 @@ Atemnot
 Atempause
 Atemzug
 Atheist
-Athen
 Athlet
 Athletin
 Atlantik
@@ -922,7 +890,6 @@ Augenweide
 Augenzeuge
 Augenzeugenbericht
 Augenzwinkern
-Augsburg
 Auktion
 Auktionator
 Auktionshaus
@@ -1043,9 +1010,7 @@ Austauschprogramm
 Auster
 Austragung
 Austragungsort
-Australien
 Australierin
-Austria
 Austritt
 Ausverkauf
 Auswahl
@@ -1117,11 +1082,9 @@ Avantgarde
 Avantgardist
 Ave
 Avenue
-Avignon
 Axt
 Azur
 Baby
-Babylon
 Babysitter
 Bachelor
 Backen
@@ -1142,7 +1105,6 @@ Badesee
 Badewanne
 Badezimmer
 Badminton
-Bagdad
 Bagger
 Bahn
 Bahnchef
@@ -1157,13 +1119,9 @@ Bahnstation
 Bahnsteig
 Bahnstrecke
 Bahnverkehr
-Bahrain
 Baisse
 Bakterium
-Baku
 Balanceakt
-Bali
-Balkan
 Balken
 Balkon
 Ballade
@@ -1179,7 +1137,6 @@ Ballverlust
 Ballwechsel
 Balsam
 Balte
-Baltikum
 Banane
 Bandage
 Bandbreite
@@ -1187,7 +1144,6 @@ Bandit
 Bandleader
 Bandmitglied
 Bange
-Bangladesch
 Banja
 Bankangestellte
 Bankdirektor
@@ -1215,7 +1171,6 @@ Baracke
 Barbar
 Barbarei
 Barbier
-Barcelona
 Bargeld
 Bariton
 Barkeeper
@@ -1229,13 +1184,11 @@ Barrikade
 Bart
 Basar
 Baseball
-Basel
 Basilika
 Basis
 Basispunkt
 Basistunnel
 Baske
-Baskenland
 Basketball
 Basketballer
 Bass
@@ -1328,9 +1281,7 @@ Bauwesen
 Bauwirtschaft
 Bauzaun
 Bauzeit
-Bavaria
 Bayer
-Bayern
 Beach
 Beachtung
 Beachvolleyball
@@ -1427,7 +1378,6 @@ Bein
 Beiname
 Beinbruch
 Beirat
-Beirut
 Beisammensein
 Beisein
 Beisetzung
@@ -1464,13 +1414,10 @@ Belegung
 Belehrung
 Beleidigung
 Beleuchtung
-Belgien
 Belgier
-Belgrad
 Beliebigkeit
 Beliebtheit
 Belletristik
-Bellinzona
 Belohnung
 Belvedere
 Bemerkung
@@ -1533,9 +1480,7 @@ Berichterstatter
 Berichterstattung
 Berichtigung
 Berichtsjahr
-Berlin
 Berlinerin
-Bern
 Beruf
 Berufsakademie
 Berufsausbildung
@@ -1639,7 +1584,6 @@ Beteiligte
 Beteiligung
 Beteiligungsgesellschaft
 Beteuerung
-Bethlehem
 Beton
 Betonung
 Betrachter
@@ -1753,7 +1697,6 @@ Bibliothek
 Bibliothekar
 Biedermann
 Biedermeier
-Bielefeld
 Biene
 Biennale
 Bier
@@ -1821,7 +1764,6 @@ Biotechnologie
 Biotonne
 Biotop
 Birke
-Birma
 Birnbaum
 Birne
 Bischof
@@ -1899,9 +1841,7 @@ Bohne
 Bohrer
 Bohrung
 Bolid
-Bolivien
 Bollwerk
-Bologna
 Bolzplatz
 Bombardement
 Bombardierung
@@ -1916,7 +1856,6 @@ Bon
 Bonbon
 Bond
 Bonmot
-Bonn
 Bonus
 Boom
 Bora
@@ -1927,7 +1866,6 @@ Born
 Borneo
 Borussia
 Bosheit
-Bosnien
 Bosnier
 Bosporus
 Boss
@@ -1938,7 +1876,6 @@ Botenstoff
 Botschaft
 Botschafter
 Botschafterin
-Botswana
 Boulevard
 Boulevardblatt
 Boulevardpresse
@@ -1952,12 +1889,10 @@ Boxer
 Boxkampf
 Boy
 Boykott
-Bozen
 Brache
 Branche
 Branchenprimus
 Brandanschlag
-Brandenburg
 Brandherd
 Brandkatastrophe
 Brandsatz
@@ -1967,7 +1902,6 @@ Brandstiftung
 Brandung
 Brandursache
 Brasilianer
-Brasilien
 Braten
 Bratwurst
 Brauch
@@ -1977,21 +1911,16 @@ Brauerei
 Braun
 Brauner
 Braunkohle
-Braunschweig
 Brause
 Braut
 Brautpaar
 Bravour
-Brazzaville
 Breche
 Bredouille
-Bregenz
 Brei
-Breisgau
 Breite
 Breitengrad
 Breitensport
-Bremen
 Bremerin
 Bremser
 Brennelement
@@ -2001,8 +1930,6 @@ Brennstab
 Brennstoff
 Brennstoffzelle
 Bresche
-Breslau
-Bretagne
 Breton
 Brett
 Brettspiel
@@ -2023,7 +1950,6 @@ Brille
 Brink
 Brisanz
 Brise
-Britannien
 Brite
 Britin
 Broker
@@ -2071,7 +1997,6 @@ Buchtitel
 Buchung
 Buchverlag
 Buckel
-Budapest
 Buddhismus
 Buddhist
 Bude
@@ -2080,9 +2005,7 @@ Budgetdefizit
 Budgetierung
 Buhmann
 Buhruf
-Bukarest
 Bulgare
-Bulgarien
 Bulldozer
 Bulletin
 Bumerang
@@ -2182,14 +2105,11 @@ Bungee
 Bunker
 Bureau
 Burg
-Burgenland
 Burgruine
-Burgund
 Burma
 Bursch
 Bursche
 Burschenschaft
-Burundi
 Bus
 Busbahnhof
 Busen
@@ -2204,7 +2124,6 @@ Butt
 Butter
 Butterfly
 Button
-Buxtehude
 Bye
 Bypass
 Byte
@@ -2213,20 +2132,16 @@ Cabrio
 Cabriolet
 Cafe
 Cafeteria
-Cambridge
 Camp
 Camper
 Camping
 Campingplatz
 Campus
-Canberra
 Cannabis
-Cannes
 Canyon
 Cape
 Capri
 Caravan
-Cardiff
 Caritas
 Carol
 Carrier
@@ -2287,14 +2202,11 @@ Chemieunternehmen
 Chemikalie
 Chemiker
 Chemotherapie
-Chicago
 Chief
 Chiemsee
 Chiffre
-Chile
 Chilene
 Chili
-China
 Chinese
 Chinesin
 Chip
@@ -2321,7 +2233,6 @@ Chromosom
 Chronik
 Chronist
 Chronologie
-Chur
 Cineast
 City
 Claim
@@ -2338,7 +2249,6 @@ Code
 Cola
 Collage
 Colonia
-Colorado
 Colt
 Columbia
 Combo
@@ -2357,7 +2267,6 @@ Computersimulation
 Computerspiel
 Computersystem
 Computertechnik
-Connecticut
 Container
 Containerschiff
 Contest
@@ -2368,7 +2277,6 @@ Copyright
 Cord
 Corner
 Corpus
-Cottbus
 Couch
 Couleur
 Countdown
@@ -2388,7 +2296,6 @@ Crash
 Credo
 Creek
 Crew
-Cuba
 Cup
 Cupsieger
 Curling
@@ -2397,7 +2304,6 @@ Currywurst
 Cut
 Cyberspace
 Dach
-Dachau
 Dachboden
 Dachdecker
 Dachgeschoss
@@ -2408,10 +2314,7 @@ Dachterrasse
 Dachverband
 Dackel
 Dada
-Dagestan
 Daheim
-Dakar
-Damaskus
 Damian
 Damm
 Damoklesschwert
@@ -2424,12 +2327,10 @@ Dancing
 Dandy
 Dank
 Dankbarkeit
-Danzig
 Darbietung
 Darlehen
 Darling
 Darm
-Darmstadt
 Darsteller
 Darstellerin
 Darstellung
@@ -2480,7 +2381,6 @@ Dekret
 Delegation
 Delegationsleiter
 Delegiertenversammlung
-Delhi
 Delikatesse
 Delikt
 Delinquent
@@ -2526,7 +2426,6 @@ Designerin
 Desinteresse
 Desktop
 Despot
-Dessau
 Dessert
 Dessous
 Destabilisierung
@@ -2539,7 +2438,6 @@ Deutlichkeit
 Deutsch
 Deutscher
 Deutschkenntnis
-Deutschland
 Deutschlandfunk
 Deutschschweizer
 Deutschunterricht
@@ -2673,7 +2571,6 @@ Dividende
 Division
 Dock
 Dogma
-Doha
 Doktor
 Doktorand
 Doktorarbeit
@@ -2769,7 +2666,6 @@ Drehzahl
 Dreieck
 Dreikampf
 Dreiviertelstunde
-Dresden
 Dressur
 Dringlichkeit
 Dringlichkeitsantrag
@@ -2799,13 +2695,9 @@ Druckmittel
 Dschihad
 Dschungel
 Dual
-Dubai
-Dublin
-Dubrovnik
 Duell
 Duett
 Duft
-Duisburg
 Duke
 Duktus
 Duldung
@@ -2857,13 +2749,11 @@ Ecker
 Eckpfeiler
 Eckpunkt
 Eckstein
-Ecuador
 Edelmann
 Edelmetall
 Edelstahl
 Edelstein
 Eden
-Edinburgh
 Edition
 Effekt
 Effizienz
@@ -2900,7 +2790,6 @@ Eichhorn
 Eid
 Eidgenosse
 Eidgenossenschaft
-Eifel
 Eifer
 Eifersucht
 Eigen
@@ -3090,7 +2979,6 @@ Einzugsgebiet
 Eisbahn
 Eisberg
 Eisen
-Eisenach
 Eisenbahn
 Eisenbahner
 Eisenbahngesellschaft
@@ -3201,7 +3089,6 @@ Engagement
 Enge
 Engel
 Engineering
-England
 Englisch
 Engpass
 Enkelin
@@ -3321,7 +3208,6 @@ Erfolgsstory
 Erfordernis
 Erforschung
 Erfrischung
-Erfurt
 Ergebnis
 Ergreifung
 Erhalt
@@ -3330,7 +3216,6 @@ Erhebung
 Erholung
 Erholungsgebiet
 Erinnerung
-Eritrea
 Erkennung
 Erkrankung
 Erkundung
@@ -3437,7 +3322,6 @@ Esser
 Essig
 Establishment
 Este
-Estland
 Etablierung
 Etablissement
 Etage
@@ -3926,7 +3810,6 @@ Fingerzeig
 Finish
 Fink
 Finke
-Finnland
 Finsternis
 Firma
 Firmenchef
@@ -3960,7 +3843,6 @@ Flagge
 Flaggschiff
 Flair
 Flamenco
-Flandern
 Flaneur
 Flanke
 Flasche
@@ -3970,7 +3852,6 @@ Fleck
 Fledermaus
 Fleisch
 Fleischer
-Flensburg
 Flexibilisierung
 Fliege
 Flieger
@@ -3982,9 +3863,7 @@ Flitzer
 Floh
 Flohmarkt
 Flop
-Florenz
 Florett
-Florida
 Floskel
 Flotte
 Fluch
@@ -4117,7 +3996,6 @@ Fraktionsvorstand
 Franc
 Franke
 Frankfurterin
-Frankreich
 Franziskaner
 Franzose
 Frau
@@ -4129,7 +4007,6 @@ Frauenbeauftragter
 Frauenbewegung
 Frauenbild
 Frauenchor
-Frauenfeld
 Frauenfrage
 Frauengruppe
 Frauenhaus
@@ -4151,7 +4028,6 @@ Freiberufler
 Freibetrag
 Freibier
 Freibrief
-Freiburg
 Freidemokrat
 Freigabe
 Freigang
@@ -4223,7 +4099,6 @@ Friedenstruppe
 Friedensverhandlung
 Friedensvertrag
 Friedhof
-Friedrichshafen
 Friese
 Frische
 Friseur
@@ -4493,7 +4368,6 @@ Geleise
 Geleit
 Gelenk
 Geliebte
-Gelsenkirchen
 Geltung
 Gemahlin
 Gemarkung
@@ -4561,7 +4435,6 @@ Generator
 Genesis
 Genesung
 Genetik
-Genf
 Genick
 Genius
 Genom
@@ -4584,11 +4457,8 @@ Geografie
 Geologe
 Geologie
 Geometrie
-Georgia
-Georgien
 Gepflogenheit
 Ger
-Gera
 Gerade
 Gerangel
 Gerber
@@ -4605,7 +4475,6 @@ Gerichtsverfahren
 Gerichtsverhandlung
 Gerichtsvollzieher
 Germane
-Germania
 Germanist
 Germanistik
 Gerstensaft
@@ -4757,8 +4626,6 @@ Gewissheit
 Gewitter
 Gewohnheit
 Gezerre
-Ghana
-Gibraltar
 Gier
 Giftgas
 Giftstoff
@@ -4781,10 +4648,8 @@ Glanzleistung
 Glanzlicht
 Glanzpunkt
 Glanzzeit
-Glarus
 Glaser
 Glasfaser
-Glasgow
 Glashaus
 Glasnost
 Glasscheibe
@@ -4832,7 +4697,6 @@ Gong
 Goodwill
 Google
 Gorilla
-Goslar
 Gott
 Gottesdienst
 Gotteshaus
@@ -4868,9 +4732,7 @@ Grauen
 Grausamkeit
 Grauzone
 Gray
-Graz
 Greif
-Greifswald
 Greis
 Gremium
 Grenzbereich
@@ -4888,7 +4750,6 @@ Grenztruppe
 Grenzwert
 Grenzziehung
 Grieche
-Griechenland
 Griechisch
 Griff
 Grill
@@ -4978,7 +4839,6 @@ Gutshof
 Gymnasiast
 Gymnasium
 Gymnastik
-Haag
 Haarschnitt
 Habe
 Haben
@@ -5003,9 +4863,7 @@ Hagel
 Hahn
 Hahnenkamm
 Hai
-Haifa
 Hain
-Haiti
 Haken
 Hakenkreuz
 Halbbruder
@@ -5037,9 +4895,7 @@ Halter
 Haltestelle
 Halteverbot
 Haltung
-Hamburg
 Hamburgerin
-Hameln
 Hammer
 Hamster
 Han
@@ -5100,13 +4956,10 @@ Hanf
 Hang
 Hangar
 Hanke
-Hannover
-Hanoi
 Hanse
 Hanseat
 Hansestadt
 Happening
-Harare
 Hardcore
 Hardliner
 Hardware
@@ -5227,7 +5080,6 @@ Hautfarbe
 Hautkrebs
 Havarie
 Havel
-Hawaii
 Hearing
 Hebamme
 Heber
@@ -5240,7 +5092,6 @@ Heftigkeit
 Hege
 Hegemonie
 Hehlerei
-Heidelberg
 Heil
 Heiland
 Heilbad
@@ -5297,7 +5148,6 @@ Helium
 Helle
 Heller
 Helligkeit
-Helsinki
 Hemd
 Hemmnis
 Hemmschwelle
@@ -5342,7 +5192,6 @@ Herz
 Herzanfall
 Herzblatt
 Herzblut
-Herzegowina
 Herzenslust
 Herzinfarkt
 Herzlichkeit
@@ -5351,7 +5200,6 @@ Herzogtum
 Herzoperation
 Herzschlag
 Herzversagen
-Hessen
 Hetze
 Hetzjagd
 Heu
@@ -5475,8 +5323,6 @@ Hoheit
 Hohlraum
 Hohn
 Holding
-Holland
-Hollywood
 Holocaust
 Holstein
 Holz
@@ -5484,10 +5330,7 @@ Holzbau
 Holzhaus
 Holzschnitt
 Holzweg
-Homburg
 Hommage
-Honduras
-Hongkong
 Honig
 Honorar
 Hooligan
@@ -5570,7 +5413,6 @@ Idylle
 Igel
 Ignoranz
 Ikone
-Illinois
 Illusion
 Illustration
 Image
@@ -5611,9 +5453,7 @@ Inbrunst
 Inder
 Index
 Indian
-Indiana
 Indianer
-Indien
 Indikation
 Indikator
 Indio
@@ -5624,7 +5464,6 @@ Individualist
 Individualverkehr
 Individuum
 Indiz
-Indonesien
 Indonesier
 Industrialisierung
 Industrie
@@ -5716,9 +5555,7 @@ Innenseite
 Innensenator
 Innenstadt
 Innovation
-Innsbruck
 Innung
-Innviertel
 Input
 Inquisition
 Insasse
@@ -5813,13 +5650,10 @@ Investor
 Investorengruppe
 Inzest
 Ion
-Irak
 Iraker
 Irakkrieg
-Iran
 Iraner
 Ire
-Irland
 Ironie
 Irrfahrt
 Irritation
@@ -5829,15 +5663,10 @@ Irrweg
 Isar
 Ischl
 Islam
-Islamabad
 Islamismus
 Islamist
-Island
 Isolation
 Isolierung
-Israel
-Istanbul
-Italien
 Italiener
 Italienisch
 Jacht
@@ -5885,12 +5714,9 @@ Jahrtausend
 Jahrtausendwechsel
 Jahrtausendwende
 Jahrzehnt
-Jakarta
 Jalousie
-Jamaika
 Jammer
 Januar
-Japan
 Japanerin
 Jargon
 Jasmin
@@ -5900,10 +5726,7 @@ Jazz
 Jazzer
 Jazzmusiker
 Jeep
-Jemen
-Jena
 Jenseits
-Jerez
 Jesuit
 Jetzt
 Jobsuche
@@ -5913,13 +5736,11 @@ Jodler
 Jogger
 Jogging
 Joghurt
-Johannesburg
 Johanniter
 Joint
 Joker
 Jongleur
 Jordan
-Jordanien
 Jordanier
 Journalismus
 Journalist
@@ -5961,7 +5782,6 @@ Jugendverband
 Jugendzeit
 Jugendzentrum
 Jugoslawe
-Jugoslawien
 Jumbo
 Jungbauer
 Junge
@@ -6003,7 +5823,6 @@ Kabinett
 Kabinettsmitglied
 Kabinettssitzung
 Kabinettsumbildung
-Kabul
 Kachel
 Kachelofen
 Kadaver
@@ -6014,12 +5833,10 @@ Kaffeehaus
 Kaffeemaschine
 Kahlschlag
 Kahn
-Kairo
 Kaiser
 Kaiserin
 Kaiserreich
 Kaiserschnitt
-Kaiserslautern
 Kajak
 Kakao
 Kaktus
@@ -6030,21 +5847,17 @@ Kalender
 Kalenderjahr
 Kaliber
 Kalif
-Kalifornien
-Kaliningrad
 Kalk
 Kalkulation
 Kalle
 Kalorie
 Kalzium
-Kambodscha
 Kamel
 Kamera
 Kamerad
 Kameradschaft
 Kameramann
 Kamerateam
-Kamerun
 Kamin
 Kamm
 Kammer
@@ -6069,7 +5882,6 @@ Kampfjet
 Kampfkraft
 Kampfrichter
 Kampfstoff
-Kanada
 Kanadier
 Kanadierin
 Kanal
@@ -6121,10 +5933,8 @@ Kappe
 Kappel
 Kapriole
 Kapsel
-Kapstadt
 Kapuze
 Kar
-Karabach
 Karambolage
 Karaoke
 Karate
@@ -6133,10 +5943,8 @@ Kardinal
 Karenz
 Karenzgeld
 Karfreitag
-Karibik
 Karikatur
 Karikaturist
-Karlsruhe
 Karneval
 Karnevalist
 Karosse
@@ -6159,12 +5967,10 @@ Kartenvorverkauf
 Kartoffel
 Karton
 Karussell
-Kasachstan
 Kaserne
 Kasper
 Kassa
 Kasse
-Kassel
 Kassenarzt
 Kassenschlager
 Kassenwart
@@ -6180,9 +5986,7 @@ Kasten
 Katakombe
 Katalane
 Katalog
-Katalonien
 Katalysator
-Katar
 Katastrophe
 Katastrophengebiet
 Katastrophenschutz
@@ -6203,7 +6007,6 @@ Kaufmann
 Kaufpreis
 Kaufvertrag
 Kaugummi
-Kaukasus
 Kaution
 Kavalier
 Kavaliersdelikt
@@ -6224,14 +6027,12 @@ Kelle
 Kellerraum
 Kellner
 Kellnerin
-Kenia
 Kenner
 Kenntnis
 Kennwort
 Kennzahl
 Kennzeichen
 Kennzeichnung
-Kentucky
 Keramik
 Kerbe
 Kerker
@@ -6259,14 +6060,11 @@ Keule
 Keyboard
 Keyboarder
 Khan
-Khartum
 Kicker
 Kid
 Kidnapper
 Kies
-Kiew
 Kiez
-Kigali
 Killer
 Kilo
 Kilogramm
@@ -6312,13 +6110,11 @@ Kinderzimmer
 Kindesalter
 Kindesmissbrauch
 Kindheit
-Kingston
 Kinn
 Kino
 Kinocenter
 Kinofilm
 Kinosaal
-Kinshasa
 Kiosk
 Kippe
 Kirchdorf
@@ -6478,7 +6274,6 @@ Koalitionsvereinbarung
 Koalitionsverhandlung
 Koalitionsvertrag
 Kober
-Koblenz
 Kobold
 Kochbuch
 Kochkunst
@@ -6516,7 +6311,6 @@ Kolonie
 Kolonne
 Koloss
 Kolumbianer
-Kolumbien
 Kolumne
 Kolumnist
 Kombilohn
@@ -6619,7 +6413,6 @@ Konsolidierung
 Konsorte
 Konsortium
 Konstante
-Konstantinopel
 Konstellation
 Konstitution
 Konstrukt
@@ -6696,7 +6489,6 @@ Koordinate
 Koordination
 Koordinator
 Koordinierung
-Kopenhagen
 Kopf
 Kopfball
 Kopfbedeckung
@@ -6715,7 +6507,6 @@ Koproduktion
 Koralle
 Koran
 Korb
-Korea
 Koreaner
 Korken
 Kormoran
@@ -6760,7 +6551,6 @@ Kraftprobe
 Kraftstoff
 Kraftwerk
 Kragen
-Krakau
 Kralle
 Kram
 Kramer
@@ -6808,7 +6598,6 @@ Kreditnehmer
 Kreditvergabe
 Kreditwirtschaft
 Kreditzins
-Krefeld
 Kreide
 Kreis
 Kreisausschuss
@@ -6832,7 +6621,6 @@ Krematorium
 Kreml
 Kremser
 Kren
-Kreta
 Kreuz
 Kreuzbandriss
 Kreuzer
@@ -6863,7 +6651,6 @@ Kriegsverbrecher
 Kriegsverbrechertribunal
 Kriegszeit
 Kriegszustand
-Krim
 Krimi
 Kriminalbeamter
 Kriminalfall
@@ -6891,7 +6678,6 @@ Kritiker
 Kritikerin
 Kritikpunkt
 Kroate
-Kroatien
 Kroatin
 Krokodil
 Krone
@@ -6902,7 +6688,6 @@ Kronzeugenregelung
 Krug
 Krupp
 Kruzifix
-Kuba
 Kubaner
 Kubikmeter
 Kubikzentimeter
@@ -7007,7 +6792,6 @@ Kuratorium
 Kurde
 Kurdin
 Kurdirektor
-Kurdistan
 Kurgast
 Kurhaus
 Kurier
@@ -7048,7 +6832,6 @@ Kuss
 Kutscher
 Kutter
 Kuvert
-Kuwait
 Lab
 Label
 Labor
@@ -7177,7 +6960,6 @@ Langsamkeit
 Langstrecke
 Langzeitarbeitsloser
 Lanze
-Laos
 Lappen
 Laptop
 Larve
@@ -7190,7 +6972,6 @@ Lastwagen
 Lastwagenfahrer
 Lastzug
 Latein
-Lateinamerika
 Laterne
 Latino
 Latte
@@ -7331,7 +7112,6 @@ Leihgabe
 Leim
 Leinen
 Leinwand
-Leipzig
 Leis
 Leisten
 Leistung
@@ -7360,13 +7140,11 @@ Leitung
 Leitzins
 Lektion
 Lektor
-Leningrad
 Lenker
 Lenkerin
 Lenkrad
 Lenkung
 Lenz
-Lenzing
 Leopard
 Lernprozess
 Lesart
@@ -7382,7 +7160,6 @@ Let
 Lethargie
 Letten
 Letter
-Lettland
 Lettner
 Leuchte
 Leuchtturm
@@ -7396,11 +7173,9 @@ Libanese
 Liberalisierung
 Liberalismus
 Liberation
-Liberia
 Libero
 Liberty
 Libretto
-Libyen
 Licht
 Lichtbild
 Lichtblick
@@ -7428,7 +7203,6 @@ Liebhaber
 Liebling
 Lieblingsthema
 Liebschaft
-Liechtenstein
 Lied
 Liederabend
 Liedermacher
@@ -7443,9 +7217,6 @@ Lifestyle
 Liga
 Ligist
 Lilie
-Lille
-Lima
-Limburg
 Limes
 Limit
 Limite
@@ -7462,7 +7233,6 @@ Linkskurve
 Linkspartei
 Linse
 Linux
-Linz
 Linzerin
 Lion
 Lipizzaner
@@ -7470,10 +7240,8 @@ Lippenbekenntnis
 Lippenstift
 Liquidation
 Liquidierung
-Lissabon
 Liste
 Listenplatz
-Litauen
 Litauer
 Liter
 Literat
@@ -7487,14 +7255,12 @@ Literaturwissenschaft
 Literaturwissenschaftler
 Liturgie
 Live
-Liverpool
 Lizenz
 Lizenznehmer
 Lloyd
 Lobby
 Lobbyist
 Loblied
-Locarno
 Locher
 Lockerheit
 Lockerung
@@ -7527,20 +7293,16 @@ Lokalteil
 Lokalzeitung
 Lokomotive
 Lolita
-Lombardei
-London
 Look
 Lorbeer
 Lord
 Los
 Lose
 Lost
-Lothringen
 Lotse
 Lotterie
 Lotto
 Lotus
-Louisiana
 Lounge
 Lover
 Luchs
@@ -7561,7 +7323,6 @@ Luftschloss
 Luftverkehr
 Luftverschmutzung
 Luftwaffe
-Lugano
 Luke
 Lummer
 Lunch
@@ -7572,11 +7333,8 @@ Lust
 Lustgarten
 Lustspiel
 Lux
-Luxor
 Luxus
 Luxushotel
-Luzern
-Lyon
 Lyrik
 Lyriker
 Lyrikerin
@@ -7601,7 +7359,6 @@ Machtwechsel
 Machtwort
 Machtzentrum
 Machwerk
-Madagaskar
 Madame
 Made
 Madison
@@ -7611,7 +7368,6 @@ Mafia
 Mafioso
 Magazin
 Magd
-Magdeburg
 Magen
 Magersucht
 Magie
@@ -7630,25 +7386,19 @@ Mahnwache
 Mahr
 Mai
 Maibaum
-Mailand
 Mailbox
 Main
 Mainstream
 Mais
-Makedonien
 Makel
 Makler
 Makulatur
 Mal
 Malaria
-Malaysia
 Maler
 Malerei
 Malerin
 Malheur
-Mali
-Mallorca
-Malta
 Malteser
 Malwettbewerb
 Malz
@@ -7659,7 +7409,6 @@ Mammut
 Management
 Manager
 Managerin
-Managua
 Mandant
 Mandantin
 Mandat
@@ -7668,11 +7417,9 @@ Mandl
 Manege
 Mangelware
 Mangold
-Manhattan
 Manier
 Manifest
 Manifestation
-Manila
 Manipulation
 Manko
 Manndecker
@@ -7687,7 +7434,6 @@ Manufaktur
 Manuskript
 Mappe
 Mara
-Marburg
 Marge
 Marienkirche
 Marihuana
@@ -7723,17 +7469,14 @@ Marktwirtschaft
 Marmelade
 Marmor
 Marokkaner
-Marokko
 Marquis
 Marschall
 Marschrichtung
 Marschroute
-Marseille
 Martini
 Martyrium
 Marxismus
 Marxist
-Maryland
 Masche
 Maschine
 Maschinenbau
@@ -7745,7 +7488,6 @@ Maschinerie
 Maske
 Maskenball
 Maskottchen
-Massachusetts
 Massage
 Massaker
 Masse
@@ -7803,7 +7545,6 @@ Maxwell
 Mechanik
 Mechaniker
 Mechanismus
-Mecklenburg
 Medaille
 Medaillengewinner
 Mediation
@@ -7878,7 +7619,6 @@ Meistertitel
 Meisterwerk
 Melancholie
 Melange
-Melbourne
 Meldepflicht
 Meldung
 Melodie
@@ -7906,7 +7646,6 @@ Menschheit
 Menschheitsgeschichte
 Menschlichkeit
 Mephisto
-Meran
 Merchandising
 Merkblatt
 Merkmal
@@ -7946,7 +7685,6 @@ Metzler
 Meute
 Meuterei
 Mexikaner
-Miami
 Miene
 Mieteinnahme
 Mieter
@@ -8013,8 +7751,6 @@ Ministerposten
 Ministerrat
 Ministrant
 Minivan
-Minnesota
-Minsk
 Minus
 Minute
 Mischkonzern
@@ -8073,10 +7809,8 @@ Mittagszeit
 Mitte
 Mitteilung
 Mittelalter
-Mittelamerika
 Mittelbau
 Mittelbetrieb
-Mitteleuropa
 Mittelfeld
 Mittelfeldspieler
 Mittelgebirge
@@ -8151,7 +7885,6 @@ Monatsgehalt
 Monatskarte
 Monatslohn
 Mond
-Mongolei
 Monitor
 Monokultur
 Monolog
@@ -8168,12 +7901,8 @@ Montagabend
 Montage
 Montagmorgen
 Montagnachmittag
-Montana
 Montblanc
-Montenegro
 Monteur
-Montreal
-Montreux
 Monument
 Moor
 Moos
@@ -8197,7 +7926,6 @@ Morgenstern
 Morgenstunde
 Mosaik
 Moschee
-Moskau
 Moskito
 Moslem
 Most
@@ -8371,14 +8099,12 @@ Naht
 Nahverkehr
 Nahversorger
 Nahversorgung
-Nairobi
 Namensgeber
 Namensgebung
 Namensliste
 Namensschild
 Namenstag
 Namensvetter
-Namibia
 Narbe
 Narben
 Narkose
@@ -8430,11 +8156,9 @@ Naturwissenschaftler
 Navigation
 Navigationssystem
 Navigator
-Nazareth
 Nazi
 Nazizeit
 Neandertaler
-Neapel
 Nebel
 Nebeneffekt
 Nebeneinander
@@ -8464,7 +8188,6 @@ Nennwert
 Neoliberalismus
 Neon
 Neonazi
-Nepal
 Nerv
 Nervenkitzel
 Nervensystem
@@ -8491,11 +8214,9 @@ Neubaustrecke
 Neubeginn
 Neubesetzung
 Neubewertung
-Neubrandenburg
 Neueinsteiger
 Neueinstellung
 Neuemission
-Neuenburg
 Neuentwicklung
 Neuerscheinung
 Neuerung
@@ -8536,7 +8257,6 @@ Neuwahl
 Neuzeit
 Neuzugang
 Neuzulassung
-Nevada
 Newcomer
 Newsletter
 Newtonmeter
@@ -8551,7 +8271,6 @@ Niedergang
 Niederlage
 Niederlassung
 Niederrhein
-Niedersachsen
 Niederschlag
 Niederschlagung
 Niederschrift
@@ -8559,9 +8278,7 @@ Niederung
 Niemandsland
 Niere
 Nieselregen
-Nigeria
 Nigerianer
-Nikosia
 Nikotin
 Nil
 Nimbus
@@ -8570,7 +8287,6 @@ Nische
 Nitrat
 Niveau
 Nix
-Nizza
 Nobelpreis
 Nomade
 Nomenklatura
@@ -8578,14 +8294,8 @@ Nomination
 Nominierung
 Nonne
 Nonsens
-Nordamerika
 Nordbaden
-Norddeutschland
 Norden
-Nordeuropa
-Nordirland
-Norditalien
-Nordkorea
 Nordkoreaner
 Nordlicht
 Nordosten
@@ -8599,8 +8309,6 @@ Normale
 Normalfall
 Normalisierung
 Normalverbraucher
-Normandie
-Norwegen
 Nostalgie
 Nostalgiker
 Not
@@ -8706,10 +8414,8 @@ Obstbaum
 Ochs
 Ochse
 Ode
-Odenwald
 Odeon
 Oder
-Odessa
 Odyssee
 Ofen
 Ofenloch
@@ -8731,7 +8437,6 @@ Okkupation
 Oktober
 Oktoberfest
 Oktoberrevolution
-Oldenburg
 Oldtimer
 Olive
 Olymp
@@ -8745,7 +8450,6 @@ Olympiasiegerin
 Olympiastadion
 Olympiastadt
 Oma
-Oman
 Ombudsmann
 Omega
 Omen
@@ -8791,7 +8495,6 @@ Ordnung
 Ordnungsamt
 Ordnungskraft
 Ordnungswidrigkeit
-Oregon
 Organ
 Organisation
 Organisationsform
@@ -8805,7 +8508,6 @@ Organspende
 Orgasmus
 Orgel
 Orgie
-Orient
 Orientierung
 Orientierungshilfe
 Orientierungslosigkeit
@@ -8835,13 +8537,8 @@ Ortsverein
 Ortsvorsteher
 Ortszeit
 Ortszentrum
-Osaka
 Oscar
-Ostafrika
-Ostasien
 Ostberlin
-Ostblock
-Ostdeutschland
 Osten
 Osteoporose
 Osterei
@@ -8851,8 +8548,6 @@ Ostermontag
 Ostern
 Ostersonntag
 Osterweiterung
-Osteuropa
-Ostfriesland
 Ostgrenze
 Ostler
 Ostpolitik
@@ -8863,7 +8558,6 @@ Ostseite
 Oststaat
 Ostteil
 Osttimor
-Osttirol
 Outdoor
 Outfit
 Output
@@ -8882,18 +8576,14 @@ Paarung
 Pacht
 Pachtvertrag
 Packung
-Padua
 Page
-Paisley
 Pak
 Paket
-Pakistan
 Pakt
 Palais
 Palast
 Palazzo
 Pale
-Palermo
 Palette
 Palme
 Palmengarten
@@ -8950,7 +8640,6 @@ Parlamentsmehrheit
 Parlamentssitz
 Parlamentssitzung
 Parlamentswahl
-Parma
 Parodie
 Part
 Partei
@@ -9039,7 +8728,6 @@ Pegelstand
 Peiniger
 Peinlichkeit
 Peitsche
-Peking
 Pelz
 Penalty
 Pendant
@@ -9047,7 +8735,6 @@ Pendel
 Pendler
 Penis
 Penner
-Pennsylvania
 Penny
 Pension
 Pensionierung
@@ -9066,7 +8753,6 @@ Performance
 Periode
 Peripherie
 Perser
-Persien
 Persiflage
 Person
 Personal
@@ -9092,7 +8778,6 @@ Personenverkehr
 Personenwagen
 Personenzug
 Perspektive
-Peru
 Perversion
 Peseta
 Peso
@@ -9350,7 +9035,6 @@ Portier
 Portion
 Porto
 Portrait
-Portugal
 Portugiese
 Porzellan
 Posaune
@@ -9380,12 +9064,10 @@ Postulat
 Potenz
 Potenzial
 Potpourri
-Potsdam
 Pott
 Pound
 Powerplay
 Pracht
-Prag
 Pragmatiker
 Pragmatismus
 Praktik
@@ -9442,7 +9124,6 @@ Pressestimme
 Pressewart
 Pressezentrum
 Prestige
-Pretoria
 Priester
 Priesterweihe
 Prim
@@ -9572,7 +9253,6 @@ Prothese
 Protokoll
 Proton
 Prototyp
-Provence
 Provenienz
 Provider
 Provinz
@@ -9730,7 +9410,6 @@ Ramadan
 Rambo
 Rampe
 Rampenlicht
-Ramsau
 Ranch
 Randal
 Randalierer
@@ -9740,7 +9419,6 @@ Range
 Rangelei
 Ranger
 Rangliste
-Rangun
 Rank
 Ranking
 Rap
@@ -9919,7 +9597,6 @@ Regenbogen
 Regeneration
 Regenfall
 Regenguss
-Regensburg
 Regenschauer
 Regenschirm
 Regent
@@ -10159,9 +9836,7 @@ Rezeptor
 Rezeptur
 Rezession
 Rhein
-Rheingau
 Rheinhessen
-Rheinland
 Rheintal
 Rheinufer
 Rhetorik
@@ -10169,7 +9844,6 @@ Rheuma
 Rhone
 Rhythmik
 Rhythmus
-Riad
 Richter
 Richterin
 Richterskala
@@ -10189,8 +9863,6 @@ Riesenrad
 Riesenslalom
 Riesentorlauf
 Riesling
-Riga
-Rimini
 Rind
 Rinde
 Rinderseuche
@@ -10259,12 +9931,10 @@ Rosengarten
 Rosenkranz
 Rosenmontag
 Rosine
-Rostock
 Rot
 Rotation
 Rotlicht
 Rotstift
-Rotterdam
 Rottweiler
 Rotwein
 Rouge
@@ -10273,7 +9943,6 @@ Route
 Routine
 Routinier
 Rowdy
-Ruanda
 Rubel
 Rubin
 Rubrik
@@ -10293,7 +9962,6 @@ Ruhepause
 Ruhestand
 Ruhetag
 Ruhm
-Ruhrgebiet
 Ruin
 Ruine
 Rum
@@ -10328,7 +9996,6 @@ Rutsche
 Saal
 Saalbau
 Saar
-Saarland
 Saat
 Saatgut
 Sabena
@@ -10344,7 +10011,6 @@ Sachlichkeit
 Sachpreis
 Sachschaden
 Sachse
-Sachsen
 Sachspende
 Sachverhalt
 Sachverstand
@@ -10356,9 +10022,7 @@ Safe
 Saft
 Saga
 Sage
-Sahara
 Sahne
-Saigon
 Saison
 Saisonauftakt
 Saisonbeginn
@@ -10380,17 +10044,14 @@ Salbe
 Saldo
 Saline
 Salon
-Saloniki
 Salto
 Salve
 Salz
 Salzach
 Salzburgerin
-Salzkammergut
 Salzwasser
 Samariter
 Samba
-Sambia
 Samen
 Sammelaktion
 Sammelband
@@ -10425,8 +10086,6 @@ Sanierungskonzept
 Sanierungsplan
 Sanierungsprogramm
 Sanktion
-Sarajevo
-Sardinien
 Sarg
 Sarkasmus
 Sarkophag
@@ -10442,11 +10101,9 @@ Satz
 Satzung
 Sauberkeit
 Saubermann
-Saudi
 Sauer
 Sauerei
 Sauerkraut
-Sauerland
 Sauerstoff
 Sauna
 Saurier
@@ -10473,7 +10130,6 @@ Schadstoff
 Schadstoffbelastung
 Schaf
 Schaffen
-Schaffhausen
 Schaffner
 Schaffung
 Schah
@@ -10492,7 +10148,6 @@ Scham
 Schamane
 Schande
 Schandfleck
-Schanghai
 Scharia
 Schatten
 Schattendasein
@@ -10621,8 +10276,6 @@ Schleier
 Schleimhaut
 Schlepper
 Schlepptau
-Schlesien
-Schleswig
 Schleuse
 Schleuser
 Schlich
@@ -10718,7 +10371,6 @@ Schonung
 Schopf
 Schornstein
 Schotter
-Schottland
 Schranke
 Schranz
 Schraube
@@ -10855,10 +10507,8 @@ Schwarzer
 Schwarzfahrer
 Schwarzgeld
 Schwarzmarkt
-Schwarzwald
 Schwebe
 Schwede
-Schweden
 Schwedin
 Schwefel
 Schwefeldioxid
@@ -10871,7 +10521,6 @@ Schweinchen
 Schweinefleisch
 Schweinepest
 Schweinerei
-Schweiz
 Schweizerin
 Schwelle
 Schwellenland
@@ -10909,7 +10558,6 @@ Schwund
 Schwung
 Schwur
 Schwurgericht
-Schwyz
 Scientologe
 Scientology
 Scout
@@ -11026,12 +10674,10 @@ Senna
 Sensation
 Sense
 Sensor
-Seoul
 Separatist
 September
 Sequenz
 Serbe
-Serbien
 Serenade
 Serge
 Sergeant
@@ -11058,7 +10704,6 @@ Show
 Showdown
 Showmaster
 Shuttle
-Sibirien
 Sichel
 Sicherheit
 Sicherheitsabstand
@@ -11118,10 +10763,8 @@ Silizium
 Silk
 Silo
 Silvesternacht
-Simbabwe
 Simulation
 Simulator
-Sinai
 Sinfonie
 Sinfonieorchester
 Singkreis
@@ -11146,11 +10789,9 @@ Sitzplatz
 Sitzung
 Sitzungssaal
 Sixt
-Sizilien
 Ska
 Skala
 Skandal
-Skandinavien
 Skandinavier
 Skat
 Skateboard
@@ -11182,9 +10823,7 @@ Slapstick
 Slip
 Slogan
 Slowake
-Slowakei
 Slowene
-Slowenien
 Slum
 Smog
 Smoking
@@ -11196,7 +10835,6 @@ Society
 Sockel
 Socken
 Sofa
-Sofia
 Soforthilfe
 Sofortprogramm
 Software
@@ -11218,11 +10856,9 @@ Soldatin
 Sole
 Solidargemeinschaft
 Solidarpakt
-Solingen
 Solist
 Solistin
 Solo
-Somalia
 Sommer
 Sommerabend
 Sommerakademie
@@ -11355,7 +10991,6 @@ Spalier
 Spalt
 Spalte
 Spaltung
-Spanien
 Spanier
 Spanierin
 Spanne
@@ -11375,7 +11010,6 @@ Sparplan
 Sparpolitik
 Sparprogramm
 Sparsamkeit
-Sparta
 Sparte
 Sparzwang
 Spaten
@@ -11411,8 +11045,6 @@ Sperre
 Sperrgebiet
 Sperrstunde
 Sperrung
-Spessart
-Speyer
 Spezialeinheit
 Spezialgebiet
 Spezialisierung
@@ -11699,7 +11331,6 @@ Stahl
 Stahlindustrie
 Stahlkonzern
 Stahlwerk
-Stalingrad
 Stalinismus
 Stall
 Stallung
@@ -11777,7 +11408,6 @@ Stecker
 Stefan
 Steg
 Stehplatz
-Steiermark
 Steig
 Steiger
 Steigerung
@@ -11825,7 +11455,6 @@ Sternsinger
 Sternstunde
 Sternwarte
 Sternzeichen
-Stettin
 Steueraufkommen
 Steuerausfall
 Steuerbefreiung
@@ -11893,7 +11522,6 @@ Stipendium
 Stippvisite
 Stirn
 Stockerl
-Stockholm
 Stockwerk
 Stoff
 Stoffwechsel
@@ -11933,7 +11561,6 @@ Strahl
 Strahlenbelastung
 Strahlenschutz
 Strahlung
-Stralsund
 Strand
 Strandbad
 Strang
@@ -12039,7 +11666,6 @@ Sturheit
 Sturmflut
 Sturz
 Stute
-Stuttgart
 Styling
 Subjekt
 Subkontinent
@@ -12080,7 +11706,6 @@ Surrealist
 Sushi
 Suspendierung
 Swimmingpool
-Sydney
 Symbiose
 Symbol
 Symbolfigur
@@ -12128,7 +11753,6 @@ Tabu
 Tabubruch
 Tabuthema
 Tadel
-Tadschikistan
 Tafel
 Tagblatt
 Tagebau
@@ -12155,8 +11779,6 @@ Tahiti
 Tai
 Taifun
 Taille
-Taipeh
-Taiwan
 Take
 Taktik
 Taktiker
@@ -12165,7 +11787,6 @@ Talent
 Taler
 Talfahrt
 Talkshow
-Tallinn
 Talsohle
 Talsperre
 Talstation
@@ -12181,7 +11802,6 @@ Tankwagen
 Tankwart
 Tanne
 Tannenbaum
-Tansania
 Tante
 Tantieme
 Tanz
@@ -12213,7 +11833,6 @@ Taschengeld
 Taschenlampe
 Taschenrechner
 Taschentuch
-Taschkent
 Task
 Tasse
 Tastatur
@@ -12262,7 +11881,6 @@ Technologiezentrum
 Teddy
 Teenager
 Teenie
-Teheran
 Teich
 Teig
 Teil
@@ -12357,12 +11975,10 @@ Teuerungsrate
 Teufel
 Teufelskreis
 Texaner
-Texas
 Texter
 Textil
 Textilindustrie
 Textverarbeitung
-Thailand
 Theater
 Theaterabend
 Theatergruppe
@@ -12389,13 +12005,11 @@ Therme
 Thermometer
 These
 Thesis
-Thessaloniki
 Thing
 Thon
 Thriller
 Thron
 Thronfolger
-Thurgau
 Tibeter
 Tick
 Ticker
@@ -12433,8 +12047,6 @@ Timbre
 Timing
 Tinte
 Tip
-Tirana
-Tirol
 Tirolerin
 Tisch
 Tischler
@@ -12469,9 +12081,7 @@ Todesstrafe
 Todestag
 Todesursache
 Todesurteil
-Togo
 Toilette
-Tokio
 Toleranz
 Tolerierung
 Tolle
@@ -12496,7 +12106,6 @@ Torerfolg
 Torfrau
 Tormann
 Tornado
-Toronto
 Torpedo
 Torschuss
 Torso
@@ -12504,7 +12113,6 @@ Torte
 Tortur
 Torwart
 Tory
-Toskana
 Totalitarismus
 Totalschaden
 Totenkopf
@@ -12631,11 +12239,8 @@ Trieb
 Triebfeder
 Triebwagen
 Triebwerk
-Trier
-Triest
 Trillerpfeife
 Trilogie
-Trinidad
 Trinker
 Trinkgeld
 Trinkwasser
@@ -12648,7 +12253,6 @@ Trittbrettfahrer
 Triumph
 Trockenheit
 Troika
-Troja
 Troll
 Trommel
 Trommler
@@ -12673,7 +12277,6 @@ Truppe
 Truppenabzug
 Trust
 Tscheche
-Tschechien
 Tschechin
 Tschechoslowakei
 Tsunami
@@ -12685,16 +12288,13 @@ Tulpe
 Tummelplatz
 Tumor
 Tumult
-Tunesien
 Tunesier
-Tunis
 Tunnel
 Tunnelbau
 Turban
 Turbine
 Turbo
 Turbulenz
-Turin
 Turm
 Turner
 Turnerin
@@ -12714,11 +12314,9 @@ Tyrann
 Tyrannei
 Ufer
 Ufo
-Uganda
 Uhr
 Uhrwerk
 Uhrzeit
-Ukraine
 Ukrainer
 Ultimatum
 Ultra
@@ -12821,7 +12419,6 @@ Unfallverursacher
 Unfug
 Ungar
 Ungarin
-Ungarn
 Ungeduld
 Ungeheuer
 Ungehorsam
@@ -12967,7 +12564,6 @@ Urenkel
 Urgestein
 Urheber
 Urheberrecht
-Uri
 Urin
 Urknall
 Urkunde
@@ -12990,18 +12586,12 @@ Urteil
 Urteilsspruch
 Urwald
 Urzeit
-Usbekistan
 User
 Uta
-Utah
 Utopie
-Utrecht
-Vaduz
 Vakuum
 Val
-Valencia
 Vampir
-Vancouver
 Vandale
 Vandalismus
 Vanille
@@ -13012,7 +12602,6 @@ Vase
 Vater
 Vaterland
 Vaterschaft
-Vatikan
 Vega
 Vegetarier
 Vegetation
@@ -13024,8 +12613,6 @@ Velodrom
 Velofahrer
 Velvet
 Vene
-Venedig
-Venezuela
 Ventil
 Ventilator
 Verabredung
@@ -13253,7 +12840,6 @@ Vernichtungskrieg
 Vernichtungslager
 Vernissage
 Vernunft
-Verona
 Verordnung
 Verpackung
 Verpackungsverordnung
@@ -13390,7 +12976,6 @@ Vetorecht
 Vetter
 Vetternwirtschaft
 Vibration
-Vichy
 Video
 Videoaufnahme
 Videoband
@@ -13419,7 +13004,6 @@ Viertelmillion
 Viertelstunde
 Vierziger
 Vierzylinder
-Vietnam
 Vietnamese
 Vietnamkrieg
 Vignette
@@ -13510,7 +13094,6 @@ Vorahnung
 Voranmeldung
 Voranschlag
 Vorarbeit
-Vorarlberg
 Voraussage
 Voraussetzung
 Voraussicht
@@ -13654,7 +13237,6 @@ Vulkanausbruch
 Waadt
 Waage
 Waagschale
-Wachau
 Wachdienst
 Wache
 Wachmann
@@ -13739,22 +13321,18 @@ Waisenkind
 Wal
 Wald
 Waldbrand
-Waldeck
 Waldgebiet
 Waldorfschule
 Waldrand
 Waldsee
 Waldstatt
-Waldviertel
 Waldweg
-Wales
 Walfang
 Walkman
 Wallach
 Wallfahrt
 Wallfahrtskirche
 Wallfahrtsort
-Wallis
 Walter
 Walz
 Walze
@@ -13788,7 +13366,6 @@ Warnschuss
 Warnsignal
 Warnstreik
 Warnung
-Warschau
 Warte
 Warteliste
 Warteschlange
@@ -13821,7 +13398,6 @@ Wasserversorgung
 Wasserwerfer
 Wasserwerk
 Wasserwirtschaft
-Waterloo
 Wattenmeer
 Web
 Webseite
@@ -13875,7 +13451,6 @@ Weihnachtszeit
 Weihrauch
 Weile
 Weiler
-Weimar
 Wein
 Weinbau
 Weinbauer
@@ -14001,17 +13576,13 @@ Wertvorstellung
 Wesen
 Weser
 Wespe
-Westafrika
 Westautobahn
 Westberlin
-Westdeutschland
 Weste
 Westen
 Western
 Westerwald
-Westeuropa
 Westfale
-Westjordanland
 Westler
 Westniveau
 Westschweiz
@@ -14038,7 +13609,6 @@ Wettkampftag
 Wettlauf
 Wettrennen
 Wettstreit
-Wetzlar
 Whiskey
 Whisky
 Wichtigkeit
@@ -14069,10 +13639,8 @@ Wiedervereinigung
 Wiederverwertung
 Wiederwahl
 Wiege
-Wien
 Wienerin
 Wienerwald
-Wiesbaden
 Wiese
 Wiesel
 Wiesn
@@ -14087,7 +13655,6 @@ Wildschwein
 Wildtier
 Wildwasser
 Wildwuchs
-Wilhelmshaven
 Wille
 Willensbildung
 Willkommen
@@ -14180,7 +13747,6 @@ Wissenschaftlerin
 Wissenschaftsminister
 Wissenschaftsministerium
 Wissensstand
-Wittenberg
 Witterung
 Witwe
 Witwer
@@ -14244,7 +13810,6 @@ Wonne
 Wood
 Workshop
 Workstation
-Worms
 Wort
 Wortgefecht
 Wortlaut
@@ -14283,7 +13848,6 @@ Youngster
 Yuan
 Yuppie
 Zabel
-Zagreb
 Zahl
 Zahlenwerk
 Zahler
@@ -14367,7 +13931,6 @@ Zensor
 Zensur
 Zentimeter
 Zentner
-Zentralasien
 Zentralbank
 Zentralbankrat
 Zentrale
@@ -14606,4 +14169,3 @@ Zyklus
 Zylinder
 Zyniker
 Zynismus
-Zypern
