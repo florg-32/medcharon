@@ -10,7 +10,12 @@
   };
 
   outputs =
-    { nixpkgs, rust-overlay, ... }:
+    {
+      self,
+      nixpkgs,
+      rust-overlay,
+      ...
+    }:
     let
       pkgs = import nixpkgs {
         system = "x86_64-linux";
@@ -50,6 +55,82 @@
 
         doCheck = false;
       };
+
+      nixosModules.default =
+        {
+          config,
+          lib,
+          pkgs,
+          ...
+        }:
+        let
+          cfg = config.services.medcharon;
+          tomlFormat = pkgs.formats.toml { };
+        in
+        {
+          options.services.medcharon = {
+            enable = lib.mkEnableOption "the medcharon static web app served by static-web-server";
+            host = lib.mkOption {
+              type = lib.types.str;
+              default = "127.0.0.1";
+            };
+            port = lib.mkOption {
+              type = lib.types.port;
+              default = 8080;
+            };
+            package = lib.mkOption {
+              type = lib.types.package;
+              default = self.packages.x86_64-linux.default;
+            };
+            settings = lib.mkOption {
+              type = lib.types.submodule { freeformType = tomlFormat.type; };
+              default = { };
+              example = {
+                general = {
+                  log-level = "info";
+                  compression = true;
+                  cache-control-headers = true;
+                };
+              };
+              description = "full static-web-server config";
+            };
+          };
+
+          config = lib.mkIf cfg.enable {
+            services.medcharon.settings.general = {
+              host = lib.mkDefault cfg.host;
+              port = lib.mkDefault cfg.port;
+              root = lib.mkDefault "${cfg.package}";
+            };
+
+            systemd.services.medcharon = {
+              description = "medcharon static web app (static-web-server)";
+              wantedBy = [ "multi-user.target" ];
+              after = [ "network.target" ];
+              serviceConfig = {
+                ExecStart = "${lib.getExe pkgs.static-web-server} --config-file ${tomlFormat.generate "medcharon-sws.toml" cfg.settings}";
+                Restart = "on-failure";
+                DynamicUser = true;
+                NoNewPrivileges = true;
+                ProtectSystem = "strict";
+                ProtectHome = true;
+                PrivateTmp = true;
+                PrivateDevices = true;
+                ProtectKernelTunables = true;
+                ProtectKernelModules = true;
+                ProtectControlGroups = true;
+                RestrictAddressFamilies = [
+                  "AF_INET"
+                  "AF_INET6"
+                ];
+                RestrictNamespaces = true;
+                LockPersonality = true;
+                MemoryDenyWriteExecute = true;
+                CapabilityBoundingSet = "";
+              };
+            };
+          };
+        };
 
       devShells.x86_64-linux.default = pkgs.mkShell {
         packages = with pkgs; [
