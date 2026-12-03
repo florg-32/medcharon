@@ -16,6 +16,15 @@ fn main() {
 
 #[component]
 fn App() -> Element {
+    rsx! {
+        document::Stylesheet { href: PICO_CSS }
+        document::Stylesheet { href: MAIN_CSS }
+        main { class: "container", style: "margin-top: 2rem;", WordGame {} }
+    }
+}
+
+#[component]
+fn WordGame() -> Element {
     let set = use_hook(|| words::GameSet::new());
     let selections = use_hook(|| {
         (0..set.0.len())
@@ -35,29 +44,25 @@ fn App() -> Element {
     let total = set.0.len();
 
     rsx! {
-        document::Stylesheet { href: PICO_CSS }
-        document::Stylesheet { href: MAIN_CSS }
-        main { class: "container", style: "margin-top: 2rem;",
-            div {
-                class: "toolbar",
-                style: "display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;",
-                h1 { style: "margin: 0;", "Wortflüssigkeit" }
-                Timer {}
-                div { class: "group",
-                    if let Some(score) = score {
-                        span { class: "stat", "{score} / {total}" }
-                    }
-                    button { onclick: move |_| reveal.toggle(), "Lösung" }
+        div {
+            class: "toolbar",
+            style: "display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;",
+            h1 { style: "margin: 0;", "Wortflüssigkeit" }
+            Timer {}
+            div { class: "group",
+                if let Some(score) = score {
+                    span { class: "stat", "{score} / {total}" }
                 }
+                button { onclick: move |_| reveal.toggle(), "Lösung" }
             }
-            div { style: "display: grid; gap: 1rem; margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(max(16rem, 30%), 1fr));",
-                for (i, (word, selected_answer)) in set.0.into_iter().zip(selections.clone()).enumerate() {
-                    WordComponent {
-                        index: i + 1,
-                        word,
-                        reveal,
-                        selected_answer,
-                    }
+        }
+        div { style: "display: grid; gap: 1rem; margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(max(16rem, 30%), 1fr));",
+            for (i, (word, selected_answer)) in set.0.into_iter().zip(selections.clone()).enumerate() {
+                WordComponent {
+                    index: i + 1,
+                    word,
+                    reveal,
+                    selected_answer,
                 }
             }
         }
