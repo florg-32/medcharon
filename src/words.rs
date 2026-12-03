@@ -1,5 +1,7 @@
 use std::ops::RangeInclusive;
 
+use itertools::Itertools;
+
 const WORDS: &str = include_str!("../words.txt");
 const WORD_LENGTHS: RangeInclusive<usize> = 7..=10;
 
@@ -59,7 +61,7 @@ impl Word {
         let mut chars = word.chars().map(|a| a.to_ascii_uppercase());
 
         answers[0] = chars.next().unwrap();
-        let rest = fastrand::choose_multiple(chars, 3);
+        let rest = fastrand::choose_multiple(chars.unique(), 3);
         answers[1..].copy_from_slice(&rest);
         fastrand::shuffle(&mut answers);
 
