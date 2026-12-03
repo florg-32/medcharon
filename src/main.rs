@@ -1,14 +1,13 @@
-use std::{ops::RangeInclusive, time::Duration};
+use std::time::Duration;
 
 use dioxus::prelude::*;
 use dioxus_timers::use_interval;
 
-const WORDS: &str = include_str!("../words.txt");
+mod words;
+
 const TOTAL_TIME: Duration = Duration::from_mins(20);
 const PICO_CSS: Asset = asset!("/assets/pico.min.css");
 const MAIN_CSS: Asset = asset!("/assets/main.css");
-
-const WORD_LENGTHS: RangeInclusive<usize> = 7..=10;
 
 fn main() {
     dioxus::launch(App);
@@ -16,7 +15,7 @@ fn main() {
 
 #[component]
 fn App() -> Element {
-    let set = use_hook(|| GameSet::new(&load_words()));
+    let set = use_hook(|| words::GameSet::new(&words::load_words()));
     let selections = use_hook(|| {
         (0..set.0.len())
             .map(|_| Signal::new(None::<char>))
@@ -99,74 +98,10 @@ fn Timer() -> Element {
     }
 }
 
-/// Loads the word list, grouped by length: index `i` holds words of length `WORD_LENGTHS.start() + i`.
-fn load_words() -> Vec<Vec<&'static str>> {
-    let mut words = vec![Vec::new(); WORD_LENGTHS.count()];
-    for word in WORDS.lines().map(str::trim) {
-        let len = word.chars().count();
-        if WORD_LENGTHS.contains(&len) {
-            words[len - WORD_LENGTHS.start()].push(word);
-        }
-    }
-    words
-}
-
-#[derive(Debug, Clone)]
-struct GameSet(Vec<Word>);
-
-impl GameSet {
-    pub fn new(words: &[Vec<&'static str>]) -> Self {
-        let mut set: Vec<&'static str> = Vec::new();
-        for list in words {
-            set.extend(fastrand::choose_multiple(list.iter().copied(), 4));
-        }
-        fastrand::shuffle(&mut set);
-        set.truncate(15);
-        Self(set.into_iter().map(Word::new).collect())
-    }
-}
-
-#[derive(Debug, Clone, PartialEq)]
-struct Word {
-    word: &'static str,
-    question: String,
-    answers: [char; 4],
-    solution: char,
-}
-
-impl Word {
-    fn new(word: &'static str) -> Self {
-        Self {
-            word,
-            question: Self::question(word),
-            answers: Self::answers(word),
-            solution: word.chars().next().unwrap(),
-        }
-    }
-
-    fn question(word: &str) -> String {
-        let mut chars: Vec<_> = word.to_uppercase().chars().collect();
-        fastrand::shuffle(&mut chars);
-        chars.into_iter().collect()
-    }
-
-    fn answers(word: &str) -> [char; 4] {
-        let mut answers = [' '; 4];
-        let mut chars = word.chars().map(|a| a.to_ascii_uppercase());
-
-        answers[0] = chars.next().unwrap();
-        let rest = fastrand::choose_multiple(chars, 3);
-        answers[1..].copy_from_slice(&rest);
-        fastrand::shuffle(&mut answers);
-
-        answers
-    }
-}
-
 #[component]
 fn WordComponent(
     index: usize,
-    word: Word,
+    word: words::Word,
     reveal: ReadSignal<bool>,
     selected_answer: Signal<Option<char>>,
 ) -> Element {
