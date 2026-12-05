@@ -123,7 +123,6 @@ fn RememberGame(seed: Option<u64>) -> Element {
                     time: Duration::from_mins(40),
                     onexpire: move || state.set(RememberPhase::Questions),
                 }
-                button { onclick: move |_| state.set(RememberPhase::Questions), "Skip" }
             }
         }
         RememberPhase::Questions => {
@@ -199,6 +198,11 @@ fn Timer(time: Duration, #[props(default)] onexpire: EventHandler<()>) -> Elemen
                 } else {
                     "Start"
                 }
+            }
+            button {
+                class: "outline",
+                onclick: move |_| remaining_time.set(Duration::ZERO),
+                "Skip"
             }
         }
     }
