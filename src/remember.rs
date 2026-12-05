@@ -129,8 +129,7 @@ pub struct Card {
 impl Card {
     pub fn new(rng: &mut fastrand::Rng) -> Self {
         let image_path = image_path(rng.u8(1..=100));
-        let name_chars: [_; 6] = std::array::from_fn(|_| rng.alphabetic().to_ascii_uppercase());
-        let name = name_chars.iter().collect();
+        let name = two_syllable_name(rng);
 
         let birthday = (rng.u32(1..31), rng.choice(MONTHS).unwrap().to_string());
         let medicine = rng.bool();
@@ -276,6 +275,18 @@ pub enum BloodType {
     B,
     AB,
     Null,
+}
+
+/// Generates a pronounceable two-syllable name with 6 letters (CVC + CVC, e.g. "BALDER").
+fn two_syllable_name(rng: &mut fastrand::Rng) -> String {
+    const CONSONANTS: &[u8] = b"BDFGHKLMNPRSTVWZ";
+    const VOWELS: &[u8] = b"AEIOU";
+    [
+        CONSONANTS, VOWELS, CONSONANTS, CONSONANTS, VOWELS, CONSONANTS,
+    ]
+    .iter()
+    .map(|set| *rng.choice(*set).unwrap() as char)
+    .collect()
 }
 
 const MONTHS: &[&str] = &[

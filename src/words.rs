@@ -1,6 +1,8 @@
-use itertools::Itertools;
-
 use crate::word_list;
+use itertools::Itertools;
+use std::time::Duration;
+
+pub const GAME_TIME: Duration = Duration::from_mins(20);
 
 #[derive(Debug, Clone)]
 pub struct GameSet(pub Vec<Word>);
@@ -32,10 +34,10 @@ impl Word {
         let question = chars.into_iter().collect();
 
         let mut answers = [' '; 4];
-        let mut chars = word.chars().map(|a| a.to_ascii_uppercase());
+        let mut chars = word.chars().map(|a| a.to_ascii_uppercase()).unique();
 
         answers[0] = chars.next().unwrap();
-        let rest = rng.choose_multiple(chars.unique(), 3);
+        let rest = rng.choose_multiple(chars, 3);
         answers[1..].copy_from_slice(&rest);
         rng.shuffle(&mut answers);
 
