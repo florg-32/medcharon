@@ -3,6 +3,7 @@ use std::time::Duration;
 use dioxus::prelude::*;
 use dioxus_timers::use_interval;
 
+mod remember;
 mod word_list;
 mod words;
 
@@ -14,18 +15,36 @@ fn main() {
     dioxus::launch(App);
 }
 
+#[derive(Routable, Clone, PartialEq)]
+enum Route {
+    #[route("/words")]
+    WordGame,
+    #[route("/words/:seed", WordGame)]
+    SeededWordGame { seed: u64 },
+    #[route("/remember")]
+    RememberGame,
+    #[route("/remember/:seed", RememberGame)]
+    SeededRememberGame { seed: u64 },
+}
+
 #[component]
 fn App() -> Element {
     rsx! {
         document::Stylesheet { href: PICO_CSS }
         document::Stylesheet { href: MAIN_CSS }
-        main { class: "container", style: "margin-top: 2rem;", WordGame {} }
+        main { class: "container", style: "margin-top: 2rem;", Router::<Route> {} }
     }
 }
 
 #[component]
-fn WordGame() -> Element {
-    let set = use_hook(|| words::GameSet::new(&mut fastrand::Rng::new()));
+fn WordGame(seed: Option<u64>) -> Element {
+    let mut rng = if let Some(s) = seed {
+        fastrand::Rng::with_seed(s)
+    } else {
+        fastrand::Rng::new()
+    };
+
+    let set = use_hook(|| words::GameSet::new(&mut rng));
     let selections = use_hook(|| {
         (0..set.0.len())
             .map(|_| Signal::new(None::<char>))
@@ -48,7 +67,7 @@ fn WordGame() -> Element {
             class: "toolbar",
             style: "display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;",
             h1 { style: "margin: 0;", "Wortflüssigkeit" }
-            Timer {}
+            Timer { time: words::GAME_TIME }
             div { class: "group",
                 if let Some(score) = score {
                     span { class: "stat", "{score} / {total}" }
@@ -70,8 +89,86 @@ fn WordGame() -> Element {
 }
 
 #[component]
-fn Timer() -> Element {
-    let mut remaining_time = use_signal(|| TOTAL_TIME);
+fn RememberGame(seed: Option<u64>) -> Element {
+    let mut rng = if let Some(s) = seed {
+        fastrand::Rng::with_seed(s)
+    } else {
+        fastrand::Rng::new()
+    };
+
+    let game = use_hook(|| remember::RememberGame::new(&mut rng));
+    let mut state = use_signal(|| RememberPhase::Learning);
+    let selections = use_hook(|| {
+        (0..game.questions.len())
+            .map(|_| Signal::new(None::<usize>))
+            .collect::<Vec<_>>()
+    });
+    let mut reveal = use_signal(|| false);
+
+    match *state.read() {
+        RememberPhase::Learning => rsx! {
+            Timer {
+                time: Duration::from_mins(8),
+                onexpire: move || state.set(RememberPhase::Wait),
+            }
+            div { style: "display: grid; grid-template-columns: repeat(auto-fill, minmax(max(16rem, 40%), 1fr));",
+                for card in game.cards.clone() {
+                    {card.as_component()}
+                }
+            }
+        },
+        RememberPhase::Wait => {
+            rsx! {
+                Timer {
+                    time: Duration::from_mins(40),
+                    onexpire: move || state.set(RememberPhase::Questions),
+                }
+                button { onclick: move |_| state.set(RememberPhase::Questions), "Skip" }
+            }
+        }
+        RememberPhase::Questions => {
+            // Only reads the selections while revealed, so this doesn't re-render on every click
+            let score = reveal().then(|| {
+                game.questions
+                    .iter()
+                    .zip(&selections)
+                    .filter(|(q, s)| s() == Some(q.correct_index))
+                    .count()
+            });
+            let total = game.questions.len();
+
+            rsx! {
+                div {
+                    class: "toolbar",
+                    style: "display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;",
+                    h1 { style: "margin: 0;", "Merkfähigkeit" }
+                    div { class: "group",
+                        if let Some(score) = score {
+                            span { class: "stat", "{score} / {total}" }
+                        }
+                        button { onclick: move |_| reveal.toggle(), "Lösung" }
+                    }
+                }
+                div { style: "display: grid; gap: 1rem; margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(max(16rem, 40%), 1fr));",
+                    for (i, (question, selected)) in game.questions.iter().zip(selections.clone()).enumerate() {
+                        {question.as_component(i + 1, selected, reveal())}
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy)]
+enum RememberPhase {
+    Learning,
+    Wait,
+    Questions,
+}
+
+#[component]
+fn Timer(time: Duration, #[props(default)] onexpire: EventHandler<()>) -> Element {
+    let mut remaining_time = use_signal(|| time);
     let mut timer_active = use_signal(|| false);
     let _timer = use_interval(Duration::from_secs(1), move |_| {
         if timer_active() {
@@ -81,6 +178,9 @@ fn Timer() -> Element {
     });
 
     let time_up = remaining_time().is_zero();
+    if time_up {
+        onexpire(());
+    }
     let secs = remaining_time().as_secs();
 
     rsx! {

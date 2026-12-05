@@ -4,10 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-dioxus = { version = "0.8.0-alpha.4", features = ["web"] }
+dioxus = { version = "0.8.0-alpha.4", features = ["router", "web"] }
 dioxus-timers = "0.8.0-alpha.4"
 fastrand = { version = "2.5.0", features = ["js"] }
 itertools = "0.15.0"
+strum = { version = "0.28.0", features = ["derive"] }
 
 [profile.release]
 opt-level = "z"
