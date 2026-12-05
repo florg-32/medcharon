@@ -25,7 +25,7 @@ fn App() -> Element {
 
 #[component]
 fn WordGame() -> Element {
-    let set = use_hook(|| words::GameSet::new());
+    let set = use_hook(|| words::GameSet::new(&mut fastrand::Rng::new()));
     let selections = use_hook(|| {
         (0..set.0.len())
             .map(|_| Signal::new(None::<char>))

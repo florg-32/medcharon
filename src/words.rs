@@ -6,14 +6,14 @@ use crate::word_list;
 pub struct GameSet(pub Vec<Word>);
 
 impl GameSet {
-    pub fn new() -> Self {
+    pub fn new(rng: &mut fastrand::Rng) -> Self {
         let mut set: Vec<&'static str> = Vec::new();
         for list in word_list::WORDS {
-            set.extend(fastrand::choose_multiple(list.iter().copied(), 4));
+            set.extend(rng.choose_multiple(list.iter().copied(), 4));
         }
-        fastrand::shuffle(&mut set);
+        rng.shuffle(&mut set);
         set.truncate(15);
-        Self(set.into_iter().map(Word::new).collect())
+        Self(set.into_iter().map(|w| Word::new(w, rng)).collect())
     }
 }
 
@@ -26,30 +26,24 @@ pub struct Word {
 }
 
 impl Word {
-    fn new(word: &'static str) -> Self {
-        Self {
-            word,
-            question: Self::question(word),
-            answers: Self::answers(word),
-            solution: word.chars().next().unwrap(),
-        }
-    }
-
-    fn question(word: &str) -> String {
+    fn new(word: &'static str, rng: &mut fastrand::Rng) -> Self {
         let mut chars: Vec<_> = word.to_uppercase().chars().collect();
-        fastrand::shuffle(&mut chars);
-        chars.into_iter().collect()
-    }
+        rng.shuffle(&mut chars);
+        let question = chars.into_iter().collect();
 
-    fn answers(word: &str) -> [char; 4] {
         let mut answers = [' '; 4];
         let mut chars = word.chars().map(|a| a.to_ascii_uppercase());
 
         answers[0] = chars.next().unwrap();
-        let rest = fastrand::choose_multiple(chars.unique(), 3);
+        let rest = rng.choose_multiple(chars.unique(), 3);
         answers[1..].copy_from_slice(&rest);
-        fastrand::shuffle(&mut answers);
+        rng.shuffle(&mut answers);
 
-        answers
+        Self {
+            word,
+            question,
+            answers,
+            solution: word.chars().next().unwrap(),
+        }
     }
 }
