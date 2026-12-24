@@ -1,4 +1,4 @@
-use std::time::Duration;
+use std::{rc::Rc, time::Duration};
 
 use dioxus::prelude::*;
 use dioxus_timers::use_interval;
@@ -11,11 +11,14 @@ const PICO_CSS: Asset = asset!("/assets/pico.min.css");
 const MAIN_CSS: Asset = asset!("/assets/main.css");
 
 fn main() {
-    dioxus::launch(App);
+    dioxus::LaunchBuilder::new()
+        .with_cfg(dioxus::web::Config::new().history(Rc::new(dioxus::web::HashHistory::new(false))))
+        .launch(App);
 }
 
 #[derive(Routable, Clone, PartialEq)]
 enum Route {
+    #[redirect("/", || Route::Words {})]
     #[route("/words")]
     Words,
     #[route("/words/:seed", Words)]
