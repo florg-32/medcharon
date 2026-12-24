@@ -55,6 +55,12 @@
           wasm-bindgen-cli
           binaryen
         ];
+        
+        preBuild = ''
+          export RUSTFLAGS="''${RUSTFLAGS:-} \
+            --remap-path-prefix=${rustToolchain}=/rust-toolchain \
+            --remap-path-prefix=$NIX_BUILD_TOP=/build"
+        '';
 
         buildPhase = ''
           runHook preBuild
