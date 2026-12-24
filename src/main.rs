@@ -7,7 +7,6 @@ mod remember;
 mod word_list;
 mod words;
 
-const TOTAL_TIME: Duration = Duration::from_mins(20);
 const PICO_CSS: Asset = asset!("/assets/pico.min.css");
 const MAIN_CSS: Asset = asset!("/assets/main.css");
 
@@ -18,13 +17,13 @@ fn main() {
 #[derive(Routable, Clone, PartialEq)]
 enum Route {
     #[route("/words")]
-    WordGame,
-    #[route("/words/:seed", WordGame)]
-    SeededWordGame { seed: u64 },
+    Words,
+    #[route("/words/:seed", Words)]
+    SeededWords { seed: u64 },
     #[route("/remember")]
-    RememberGame,
-    #[route("/remember/:seed", RememberGame)]
-    SeededRememberGame { seed: u64 },
+    Remember,
+    #[route("/remember/:seed", Remember)]
+    SeededRemember { seed: u64 },
 }
 
 #[component]
@@ -37,7 +36,7 @@ fn App() -> Element {
 }
 
 #[component]
-fn WordGame(seed: Option<u64>) -> Element {
+fn Words(seed: Option<u64>) -> Element {
     let mut rng = if let Some(s) = seed {
         fastrand::Rng::with_seed(s)
     } else {
@@ -89,7 +88,7 @@ fn WordGame(seed: Option<u64>) -> Element {
 }
 
 #[component]
-fn RememberGame(seed: Option<u64>) -> Element {
+fn Remember(seed: Option<u64>) -> Element {
     let mut rng = if let Some(s) = seed {
         fastrand::Rng::with_seed(s)
     } else {

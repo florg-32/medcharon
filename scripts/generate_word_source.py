@@ -15,5 +15,5 @@ for word_group in word_groups:
 
 print("pub const WORDS: &[&[&str]] = &[")
 for i in range(6, 11):
-    print(f"    &WORDS_{i},")
+    print(f"    WORDS_{i},")
 print("];")
