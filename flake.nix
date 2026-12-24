@@ -26,6 +26,22 @@
         cargo = rustToolchain;
         rustc = rustToolchain;
       };
+      dioxus-cli = pkgs.dioxus-cli.overrideAttrs (
+        final: prev: {
+          version = "0.8.0-alpha.4";
+          src = pkgs.fetchCrate {
+            pname = "dioxus-cli";
+            inherit (final) version;
+            hash = "sha256-r+FaJZZlgozckCJoCd5C5Vt95cKIYqTRXq2RGLFkTMw=";
+          };
+          buildInputs = prev.buildInputs ++ [ pkgs.aws-lc ];
+          cargoDeps = pkgs.rustPlatform.fetchCargoVendor {
+            inherit (final) src;
+            hash = "sha256-HDTXHWIjm/VmCLU+l9l+Q0TkjjT57ae1KoPUm+4LAgY=";
+          };
+          doCheck = false;
+        }
+      );
     in
     {
       packages.x86_64-linux.default = rustPlatform.buildRustPackage {
