@@ -13,12 +13,18 @@ const MAIN_CSS: Asset = asset!("/assets/main.css");
 fn main() {
     dioxus::LaunchBuilder::new()
         .with_cfg(dioxus::web::Config::new().history(Rc::new(dioxus::web::HashHistory::new(false))))
-        .launch(App);
+        .launch(|| {
+            rsx! {
+                Router::<Route> {}
+            }
+        });
 }
 
 #[derive(Routable, Clone, PartialEq)]
 enum Route {
-    #[redirect("/", || Route::Words {})]
+    #[layout(Shell)]
+    #[route("/")]
+    Home,
     #[route("/words")]
     Words,
     #[route("/words/:seed", Words)]
@@ -30,11 +36,21 @@ enum Route {
 }
 
 #[component]
-fn App() -> Element {
+fn Shell() -> Element {
     rsx! {
         document::Stylesheet { href: PICO_CSS }
         document::Stylesheet { href: MAIN_CSS }
-        main { class: "container", style: "margin-top: 2rem;", Router::<Route> {} }
+        main { class: "container", style: "margin-top: 2rem;", Outlet::<Route> {} }
+    }
+}
+
+#[component]
+fn Home() -> Element {
+    rsx! {
+        div { style: "min-height: calc(100vh - 4rem); display: flex; justify-content: center; align-items: center; flex-direction: column;",
+            Link { to: Route::Words, "Unshuffle the letters" }
+            Link { to: Route::Remember, "Brain the cards" }
+        }
     }
 }
 

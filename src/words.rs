@@ -38,7 +38,7 @@ impl Word {
 
         answers[0] = chars.next().unwrap();
         let rest = rng.choose_multiple(chars, 3);
-        answers[1..].copy_from_slice(&rest);
+        answers[1..(rest.len() + 1)].copy_from_slice(&rest);
         rng.shuffle(&mut answers);
 
         Self {

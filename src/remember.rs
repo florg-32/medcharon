@@ -94,8 +94,7 @@ impl Question {
                                 r#type: "radio",
                                 name: "rq{index}",
                                 onchange: move |_| selected.set(Some(i)),
-                                aria_invalid: reveal
-                                    .then_some(selected() == Some(i) && i != self.correct_index),
+                                aria_invalid: reveal.then_some(selected() == Some(i) && i != self.correct_index),
                             }
                             if reveal && i == self.correct_index {
                                 strong { "{answer}" }
