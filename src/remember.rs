@@ -33,17 +33,25 @@ impl RememberGame {
     }
 }
 
+/// Question types modelled after the MedAT "Gedächtnis und Merkfähigkeit" subtest
 #[derive(strum::EnumIter, Debug, Clone, Copy, PartialEq)]
 enum QuestionType {
+    /// "Welche Blutgruppe hat die Person, die aus Kroatien kommt?"
     AfromB,
-    IdStartsWith,
-    SingleAllergy,
-    CommonBloodType,
+    /// Like [`Self::AfromB`], but the person is shown as a picture
     AFromImage,
+    /// Like [`Self::AfromB`], but the answers are pictures
     ImageFromA,
-    HowManyHaveBloodtype,
-    HowManyIdStartWith,
+    /// "Wie heißt die Person, die Medikamente nimmt und die Blutgruppe B hat?"
+    TwoCriteria,
+    /// "Wie heißt die Person, deren Nummer mit 9 endet?"
+    IdDigits,
+    /// "Wie heißt die Person, die als einzige gegen Nüsse allergisch ist?"
+    SingleAllergy,
 }
+
+/// Answer E of every MedAT question
+const NONE_CORRECT: &str = "Keine der Antwortmöglichkeiten ist richtig.";
 
 #[derive(Clone, Debug)]
 pub struct Question {
@@ -51,6 +59,7 @@ pub struct Question {
     image: Option<String>,
     answers: Vec<String>,
     image_answers: bool,
+    /// Equal to `answers.len()` if [`NONE_CORRECT`] is the correct answer
     pub correct_index: usize,
 }
 
@@ -58,7 +67,8 @@ impl Question {
     fn from_cards(cards: &[Card], rng: &mut fastrand::Rng) -> Self {
         loop {
             let kind = rng.choice(QuestionType::iter()).unwrap();
-            if let Some(question) = Self::try_from_cards(kind, cards, rng) {
+            // Retry the same kind, so that kinds which often fail are not underrepresented
+            if let Some(question) = (0..20).find_map(|_| Self::try_from_cards(kind, cards, rng)) {
                 return question;
             }
         }
@@ -82,18 +92,50 @@ impl Question {
                 }
                 let image = (b == Image).then(|| card.image.clone());
                 (
-                    a.question_about(card, b),
+                    a.question_about(card, &[b]),
                     image,
                     card.field(a),
                     distractors(a, cards, rng),
                 )
             }
-            IdStartsWith => {
+            TwoCriteria => {
                 let card = rng.choice(cards).unwrap();
-                let prefix = (1..=card.id.len())
-                    .map(|n| &card.id[..n])
-                    .find(|p| cards.iter().filter(|c| c.id.starts_with(p)).count() == 1)?;
-                let text = format!("Wie heißt die Person, deren Nummer mit {prefix} beginnt?");
+                let matches = |c: &Card, fields: &[CardField]| {
+                    fields.iter().all(|&f| c.field(f) == card.field(f))
+                };
+                // Neither criterion may identify the person on its own
+                let shared = CardField::iter().filter(|&f| {
+                    f != Image && cards.iter().filter(|c| matches(c, &[f])).count() > 1
+                });
+                let known = rng.choose_multiple(shared, 2);
+                let a = CardField::random_text(rng);
+                if known.len() < 2
+                    || known.contains(&a)
+                    || cards.iter().filter(|c| matches(c, &known)).count() > 1
+                {
+                    return None;
+                }
+                (
+                    a.question_about(card, &known),
+                    None,
+                    card.field(a),
+                    distractors(a, cards, rng),
+                )
+            }
+            IdDigits => {
+                let card = rng.choice(cards).unwrap();
+                let (part, verb) = if rng.bool() {
+                    let part = (1..=2)
+                        .map(|n| &card.id[..n])
+                        .find(|p| cards.iter().filter(|c| c.id.starts_with(p)).count() == 1)?;
+                    (part, "beginnt")
+                } else {
+                    let part = (1..=2)
+                        .map(|n| &card.id[card.id.len() - n..])
+                        .find(|p| cards.iter().filter(|c| c.id.ends_with(p)).count() == 1)?;
+                    (part, "endet")
+                };
+                let text = format!("Wie heißt die Person, deren Nummer mit {part} {verb}?");
                 (text, None, card.name.clone(), distractors(Name, cards, rng))
             }
             SingleAllergy => {
@@ -112,44 +154,29 @@ impl Question {
                 );
                 (text, None, card.name.clone(), distractors(Name, cards, rng))
             }
-            CommonBloodType => {
-                let top = BloodType::iter()
-                    .max_set_by_key(|bt| cards.iter().filter(|c| c.bloodtype == *bt).count());
-                let [bloodtype] = top[..] else { return None };
-                let text = "Welche Blutgruppe kommt am häufigsten vor?".to_string();
-                (
-                    text,
-                    None,
-                    bloodtype.to_string(),
-                    BloodType::iter().map(|bt| bt.to_string()).collect(),
-                )
-            }
-            HowManyHaveBloodtype | HowManyIdStartWith => {
-                let (text, count) = if kind == HowManyHaveBloodtype {
-                    let bt = rng.choice(BloodType::iter()).unwrap();
-                    let count = cards.iter().filter(|c| c.bloodtype == bt).count();
-                    (format!("Wie viele Personen haben Blutgruppe {bt}?"), count)
-                } else {
-                    let digit = rng.digit(10);
-                    let count = cards.iter().filter(|c| c.id.starts_with(digit)).count();
-                    (format!("Wie viele Nummern beginnen mit {digit}?"), count)
-                };
-                let mut pool: Vec<String> = (0..=cards.len()).map(|n| n.to_string()).collect();
-                rng.shuffle(&mut pool);
-                (text, None, count.to_string(), pool)
-            }
         };
 
-        let mut answers: Vec<String> = std::iter::once(correct.clone())
-            .chain(pool)
+        let mut answers: Vec<String> = pool
+            .into_iter()
+            .filter(|a| *a != correct)
             .unique()
             .take(4)
             .collect();
+        // Like in the MedAT, sometimes none of the four answers is correct. This needs enough
+        // distractors, so it never happens for e.g. blood types, of which there are only four.
+        let none_correct = answers.len() == 4 && rng.usize(..5) == 0;
+        if !none_correct {
+            answers.truncate(3);
+            answers.push(correct.clone());
+        }
         rng.shuffle(&mut answers);
         Some(Self {
             text,
             image,
-            correct_index: answers.iter().position(|a| *a == correct).unwrap(),
+            correct_index: answers
+                .iter()
+                .position(|a| *a == correct)
+                .unwrap_or(answers.len()),
             answers,
             image_answers: kind == ImageFromA,
         })
@@ -161,6 +188,7 @@ impl Question {
         mut selected: Signal<Option<usize>>,
         reveal: bool,
     ) -> Element {
+        let none_index = self.answers.len();
         rsx! {
             article { style: "margin: 0;",
                 header { style: "font-weight: bold;", "{index}. {self.text}" }
@@ -170,34 +198,50 @@ impl Question {
                         style: "display: block; height: 8rem; margin: 0 auto 1rem;",
                     }
                 }
-                fieldset { style:
-                    if self.image_answers {
-                        "margin: 0; display: flex; justify-content: space-around;"
-                    } else {
-                        "margin: 0;"
-                    },
-                    for (i, answer) in self.answers.iter().enumerate() {
+                fieldset { style: "margin: 0;",
+                    div { style:
+                        if self.image_answers {
+                            "display: flex; justify-content: space-around;"
+                        },
+                        for (i, answer) in self.answers.iter().enumerate() {
+                            label {
+                                input {
+                                    r#type: "radio",
+                                    name: "rq{index}",
+                                    onchange: move |_| selected.set(Some(i)),
+                                    aria_invalid: reveal.then_some(selected() == Some(i) && i != self.correct_index),
+                                }
+                                if self.image_answers {
+                                    img {
+                                        src: "{answer}",
+                                        style:
+                                        if reveal && i == self.correct_index {
+                                            "height: 5rem; outline: 3px solid var(--pico-ins-color);"
+                                        } else {
+                                            "height: 5rem;"
+                                        },
+                                    }
+                                } else if reveal && i == self.correct_index {
+                                    strong { "{answer}" }
+                                } else {
+                                    "{answer}"
+                                }
+                            }
+                        }
+                    }
+                    // Pointless for questions with fewer options, like Ja/Nein
+                    if self.answers.len() == 4 {
                         label {
                             input {
                                 r#type: "radio",
                                 name: "rq{index}",
-                                onchange: move |_| selected.set(Some(i)),
-                                aria_invalid: reveal.then_some(selected() == Some(i) && i != self.correct_index),
+                                onchange: move |_| selected.set(Some(none_index)),
+                                aria_invalid: reveal.then_some(selected() == Some(none_index) && none_index != self.correct_index),
                             }
-                            if self.image_answers {
-                                img {
-                                    src: "{answer}",
-                                    style:
-                                    if reveal && i == self.correct_index {
-                                        "height: 5rem; outline: 3px solid var(--pico-ins-color);"
-                                    } else {
-                                        "height: 5rem;"
-                                    },
-                                }
-                            } else if reveal && i == self.correct_index {
-                                strong { "{answer}" }
+                            if reveal && none_index == self.correct_index {
+                                strong { "{NONE_CORRECT}" }
                             } else {
-                                "{answer}"
+                                "{NONE_CORRECT}"
                             }
                         }
                     }
@@ -311,8 +355,8 @@ impl CardField {
         .unwrap()
     }
 
-    /// Asks for `self` of the person identified by its `known` field
-    fn question_about(self, card: &Card, known: CardField) -> String {
+    /// Asks for `self` of the person identified by all of its `known` fields
+    fn question_about(self, card: &Card, known: &[CardField]) -> String {
         let start = match self {
             CardField::Name => "Wie heißt die Person",
             CardField::Birthday => "Wann hat die Person Geburtstag",
@@ -323,21 +367,26 @@ impl CardField {
             CardField::Country => "Aus welchem Land kommt die Person",
             CardField::Image => "Welches Bild zeigt die Person",
         };
-        let value = card.field(known);
-        let end = match known {
-            CardField::Name => format!("die {value} heißt"),
-            CardField::Birthday => format!("die am {value} Geburtstag hat"),
-            CardField::Medicine if card.medicine => "die Medikamente nimmt".to_string(),
-            CardField::Medicine => "die keine Medikamente nimmt".to_string(),
-            CardField::Bloodtype => format!("die Blutgruppe {value} hat"),
-            CardField::Allergies if card.allergies.is_empty() => {
-                "die keine Allergien hat".to_string()
-            }
-            CardField::Allergies => format!("die gegen {value} allergisch ist"),
-            CardField::Id => format!("deren Nummer {value} lautet"),
-            CardField::Country => format!("die aus {value} kommt"),
-            CardField::Image => "die auf dem Bild zu sehen ist".to_string(),
-        };
+        let end = known
+            .iter()
+            .map(|&field| {
+                let value = card.field(field);
+                match field {
+                    CardField::Name => format!("die {value} heißt"),
+                    CardField::Birthday => format!("die am {value} Geburtstag hat"),
+                    CardField::Medicine if card.medicine => "die Medikamente nimmt".to_string(),
+                    CardField::Medicine => "die keine Medikamente nimmt".to_string(),
+                    CardField::Bloodtype => format!("die Blutgruppe {value} hat"),
+                    CardField::Allergies if card.allergies.is_empty() => {
+                        "die keine Allergien hat".to_string()
+                    }
+                    CardField::Allergies => format!("die gegen {value} allergisch ist"),
+                    CardField::Id => format!("deren Nummer {value} lautet"),
+                    CardField::Country => format!("die aus {value} kommt"),
+                    CardField::Image => "die auf dem Bild zu sehen ist".to_string(),
+                }
+            })
+            .join(" und ");
         format!("{start}, {end}?")
     }
 }
