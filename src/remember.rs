@@ -128,8 +128,8 @@ impl Question {
             article { style: "margin: 0;",
                 header { style: "font-weight: bold;", "{index}. {self.text}" }
                 fieldset { style: "margin: 0; display: flex;",
-                    div {
-                        style: if self.image_answers {
+                    div { style:
+                        if self.image_answers {
                             "flex: 1; display: flex; flex-wrap: wrap; justify-content: space-around;"
                         },
                         for (i, answer) in self.answers.iter().enumerate() {

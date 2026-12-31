@@ -2,6 +2,14 @@
     /*font-size: 14px;*/
 }
 
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
 .toolbar button {
     height: 2.5rem;
     padding-block: 0;

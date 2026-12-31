@@ -123,10 +123,14 @@ fn Remember(seed: Option<u64>) -> Element {
 
     match *state.read() {
         RememberPhase::Learning => rsx! {
-            Timer {
-                time: Duration::from_mins(8),
-                onexpire: move || state.set(RememberPhase::Wait),
+            div { class: "toolbar",
+                h1 { "Merkfähigkeit" }
+                Timer {
+                    time: Duration::from_mins(8),
+                    onexpire: move || state.set(RememberPhase::Wait),
+                }
             }
+
             div { style: "display: grid; grid-template-columns: repeat(auto-fill, minmax(max(16rem, 40%), 1fr));",
                 for card in game.cards.clone() {
                     {card.as_component()}
@@ -135,9 +139,12 @@ fn Remember(seed: Option<u64>) -> Element {
         },
         RememberPhase::Wait => {
             rsx! {
-                Timer {
-                    time: Duration::from_mins(40),
-                    onexpire: move || state.set(RememberPhase::Questions),
+                div { class: "toolbar",
+                    h1 { "Merkfähigkeit" }
+                    Timer {
+                        time: Duration::from_mins(40),
+                        onexpire: move || state.set(RememberPhase::Questions),
+                    }
                 }
             }
         }
@@ -153,10 +160,9 @@ fn Remember(seed: Option<u64>) -> Element {
             let total = game.questions.len();
 
             rsx! {
-                div {
-                    class: "toolbar",
-                    style: "display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;",
+                div { class: "toolbar",
                     h1 { style: "margin: 0;", "Merkfähigkeit" }
+                    Timer { time: Duration::from_mins(15) }
                     div { class: "group",
                         if let Some(score) = score {
                             span { class: "stat", "{score} / {total}" }
