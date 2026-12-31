@@ -208,7 +208,7 @@ impl Card {
         const VOWELS: &[u8] = b"AEIOU";
         let allergy_count = rng.usize(0..5);
         Self {
-            image: format!("{}/{}.jpg", asset!("assets/people"), rng.u8(1..=100)),
+            image: format!("{}/{}.jpg", asset!("assets/people"), rng.u8(1..=200)),
             name: [
                 CONSONANTS, VOWELS, CONSONANTS, CONSONANTS, VOWELS, CONSONANTS,
             ]
