@@ -123,6 +123,7 @@
               host = lib.mkDefault cfg.host;
               port = lib.mkDefault cfg.port;
               root = lib.mkDefault "${cfg.package}";
+              page-fallback = lib.mkDefault "${cfg.package}/index.html";
             };
 
             systemd.services.medcharon = {

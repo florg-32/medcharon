@@ -1,4 +1,4 @@
-use std::{rc::Rc, time::Duration};
+use std::time::Duration;
 
 use dioxus::prelude::*;
 use dioxus_timers::use_interval;
@@ -11,13 +11,11 @@ const PICO_CSS: Asset = asset!("/assets/pico.min.css");
 const MAIN_CSS: Asset = asset!("/assets/main.css");
 
 fn main() {
-    dioxus::LaunchBuilder::new()
-        .with_cfg(dioxus::web::Config::new().history(Rc::new(dioxus::web::HashHistory::new(false))))
-        .launch(|| {
-            rsx! {
-                Router::<Route> {}
-            }
-        });
+    dioxus::LaunchBuilder::new().launch(|| {
+        rsx! {
+            Router::<Route> {}
+        }
+    });
 }
 
 #[derive(Routable, Clone, PartialEq)]
